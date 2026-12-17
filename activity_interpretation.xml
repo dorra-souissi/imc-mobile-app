@@ -1,0 +1,28 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center_horizontal" android:padding="24dp"
+    android:background="@color/background">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Interprétation IMC" android:textStyle="bold" android:textSize="22sp"
+        android:textColor="@color/text" android:layout_marginTop="28dp"/>
+    <TextView android:id="@+id/txtYourBmi" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Votre IMC : 0.00" android:textSize="19sp" android:layout_marginTop="34dp"/>
+    <TextView android:id="@+id/txtCategory" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Catégorie" android:textColor="@color/purple" android:textStyle="bold"
+        android:textSize="17sp" android:layout_marginTop="12dp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="42dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Faible"/>
+        <SeekBar android:id="@+id/seekBmi" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:max="400" android:enabled="false" android:layout_marginHorizontal="8dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fort"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginTop="34dp">
+        <Button android:id="@+id/btnSave" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Enregistrer" android:textColor="#FFFFFF" android:background="@drawable/rounded_button"/>
+        <Button android:id="@+id/btnBack" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Retour" android:textColor="#FFFFFF" android:background="@drawable/rounded_button"
+            android:layout_marginStart="16dp"/>
+    </LinearLayout>
+</LinearLayout>

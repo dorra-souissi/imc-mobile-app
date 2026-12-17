@@ -1,0 +1,40 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/background" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center_horizontal" android:padding="24dp">
+        <ImageView android:id="@+id/imgProfile" android:layout_width="104dp" android:layout_height="104dp"
+            android:src="@android:drawable/ic_menu_camera" android:scaleType="centerCrop"
+            android:background="@drawable/rounded_card" android:contentDescription="Photo de profil"
+            android:clickable="true" android:focusable="true"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Toucher pour choisir une photo" android:textColor="@color/muted" android:textSize="12sp"
+            android:layout_marginTop="6dp"/>
+        <EditText android:id="@+id/edtName" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Prénom / Nom" android:singleLine="true" android:layout_marginTop="22dp"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="24dp">
+            <TextView android:layout_width="65dp" android:layout_height="wrap_content" android:text="Taille"/>
+            <SeekBar android:id="@+id/seekHeight" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:max="120" android:progress="55"/>
+            <TextView android:id="@+id/txtHeight" android:layout_width="55dp" android:gravity="end"
+                android:layout_height="wrap_content" android:text="175 cm"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="16dp">
+            <TextView android:layout_width="65dp" android:layout_height="wrap_content" android:text="Poids"/>
+            <SeekBar android:id="@+id/seekWeight" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:max="150" android:progress="40"/>
+            <TextView android:id="@+id/txtWeight" android:layout_width="55dp" android:gravity="end"
+                android:layout_height="wrap_content" android:text="70 kg"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="28dp">
+            <Button android:id="@+id/btnCalculate" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Calculer" android:textColor="#FFFFFF" android:background="@drawable/rounded_button"/>
+            <Button android:id="@+id/btnCancel" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Annuler" android:textColor="#FFFFFF" android:background="@drawable/rounded_button"
+                android:layout_marginStart="16dp"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

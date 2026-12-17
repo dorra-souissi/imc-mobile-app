@@ -1,0 +1,18 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center_horizontal" android:padding="16dp"
+    android:background="@color/background">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Courbe d'évolution de l'IMC" android:textStyle="bold" android:textSize="20sp"
+        android:layout_marginTop="16dp"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Représentation graphique des enregistrements" android:textSize="13sp"
+        android:layout_marginTop="6dp"/>
+    <TextView android:id="@+id/txtNoData" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Aucune donnée enregistrée" android:visibility="gone" android:layout_marginTop="30dp"/>
+    <com.github.mikephil.charting.charts.LineChart android:id="@+id/lineChart"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:layout_marginTop="12dp"/>
+    <Button android:id="@+id/btnChartBack" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Retour" android:textColor="#FFFFFF" android:background="@drawable/rounded_button"/>
+</LinearLayout>
